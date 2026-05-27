@@ -1,0 +1,200 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Poppins,sans-serif;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #4f46e5,
+    #9333ea,
+    #ec4899);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+/* Main */
+
+.timer-container{
+
+    background:
+    rgba(255,255,255,.12);
+
+    backdrop-filter:
+    blur(18px);
+
+    border:
+    1px solid rgba(255,255,255,.2);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25);
+
+    text-align:center;
+}
+
+h1{
+
+    font-size:42px;
+    font-weight:700;
+}
+
+.subtitle{
+
+    color:#f3e8ff;
+    margin-bottom:30px;
+}
+
+label{
+
+    display:block;
+    text-align:left;
+    margin-bottom:8px;
+}
+
+.form-control,
+.form-select{
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:12px;
+}
+
+/* timer cards */
+
+.time-card{
+
+    background:
+    rgba(255,255,255,.15);
+
+    border-radius:22px;
+
+    padding:30px 15px;
+
+    transition:.4s;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.15);
+}
+
+.time-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    background:
+    rgba(255,255,255,.25);
+}
+
+/* flip animation */
+
+.time-card h2{
+
+    font-size:52px;
+
+    font-weight:700;
+
+    animation:
+    flip 1s;
+
+    color:#fff;
+}
+
+.time-card p{
+
+    margin-top:8px;
+
+    color:#ede9fe;
+
+    font-size:15px;
+}
+
+/* buttons */
+
+.button-area{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.btn{
+
+    border-radius:14px;
+
+    padding:10px 24px;
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    transform:scale(1.08);
+}
+
+/* message */
+
+#message{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    font-weight:600;
+
+    color:#fde68a;
+
+    min-height:40px;
+}
+
+/* animation */
+
+@keyframes flip{
+
+    0%{
+        transform:rotateX(90deg);
+        opacity:0;
+    }
+
+    100%{
+        transform:rotateX(0);
+        opacity:1;
+    }
+}
+
+@media(max-width:768px){
+
+    .timer-container{
+
+        padding:25px;
+    }
+
+    h1{
+        font-size:34px;
+    }
+
+    .time-card h2{
+        font-size:38px;
+    }
+
+    .button-area{
+        flex-direction:column;
+    }
+}
